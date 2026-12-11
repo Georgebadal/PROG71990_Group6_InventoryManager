@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/georgebadal/PROG71990_Group6_InventoryManager/PROG71990_Group6_InventoryManager",
+      "program": "/Users/georgebadal/PROG71990_Group6_InventoryManager/PROG71990_Group6_InventoryManager/build/Debug/outDebug"
+    }
+  ]
+}
